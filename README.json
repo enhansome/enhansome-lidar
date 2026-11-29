@@ -72,7 +72,7 @@
                 "id": 1433848034,
                 "language": null,
                 "license": "CC-BY-4.0",
-                "last_commit": "2026-11-26T19:52:14Z",
+                "last_commit": "2026-11-28T14:51:01Z",
                 "open_issues": 0,
                 "owner": "erdilrf-afk",
                 "repo": "erdi-lrf-specs",
@@ -305,7 +305,7 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-14T10:09:18Z",
-                "open_issues": 598,
+                "open_issues": 599,
                 "owner": "PointCloudLibrary",
                 "repo": "pcl",
                 "stars": 11236,
@@ -340,10 +340,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-14T06:53:08Z",
-                "open_issues": 1383,
+                "open_issues": 1385,
                 "owner": "isl-org",
                 "repo": "Open3D",
-                "stars": 14263,
+                "stars": 14265,
                 "topics": [
                   "3d",
                   "3d-perception",
@@ -426,7 +426,7 @@
                 "open_issues": 317,
                 "owner": "facebookresearch",
                 "repo": "pytorch3d",
-                "stars": 10010,
+                "stars": 10011,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:24:11.926Z"
@@ -454,7 +454,7 @@
                 "open_issues": 19,
                 "owner": "NVIDIAGameWorks",
                 "repo": "kaolin",
-                "stars": 5205,
+                "stars": 5204,
                 "topics": [
                   "3d-deep-learning",
                   "artificial-intelligence",
@@ -496,7 +496,7 @@
                 "open_issues": 534,
                 "owner": "pyvista",
                 "repo": "pyvista",
-                "stars": 3886,
+                "stars": 3888,
                 "topics": [
                   "3d",
                   "finite-element-analysis",
@@ -791,7 +791,7 @@
                     "open_issues": 17,
                     "owner": "PRBonn",
                     "repo": "kiss-icp",
-                    "stars": 2392,
+                    "stars": 2393,
                     "topics": [
                       "3d-mapping",
                       "icp",
@@ -1606,7 +1606,7 @@
                     "open_issues": 2,
                     "owner": "PRBonn",
                     "repo": "kiss-slam",
-                    "stars": 550,
+                    "stars": 551,
                     "topics": [
                       "lidar",
                       "lidar-slam",
@@ -1641,7 +1641,7 @@
                     "open_issues": 4,
                     "owner": "hku-mars",
                     "repo": "FAST_LIO",
-                    "stars": 5428,
+                    "stars": 5429,
                     "topics": [
                       "lidar-odometry",
                       "livox-avia-lidar"
@@ -1672,7 +1672,7 @@
                     "open_issues": 33,
                     "owner": "MOLAorg",
                     "repo": "mola",
-                    "stars": 1081,
+                    "stars": 1082,
                     "topics": [
                       "computer-vision",
                       "cxx",
@@ -1851,7 +1851,7 @@
                     "open_issues": 74,
                     "owner": "koide3",
                     "repo": "direct_visual_lidar_calibration",
-                    "stars": 1614,
+                    "stars": 1612,
                     "topics": [
                       "calibration",
                       "camera",
@@ -1981,11 +1981,11 @@
                 "id": 108102826,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T11:49:45Z",
-                "open_issues": 976,
+                "last_commit": "2026-11-29T10:19:07Z",
+                "open_issues": 979,
                 "owner": "carla-simulator",
                 "repo": "carla",
-                "stars": 14721,
+                "stars": 14726,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -2031,7 +2031,7 @@
                 "open_issues": 628,
                 "owner": "lgsvl",
                 "repo": "simulator",
-                "stars": 2464,
+                "stars": 2465,
                 "topics": [
                   "3d",
                   "airsim",
@@ -2126,7 +2126,7 @@
                 "open_issues": 22,
                 "owner": "autowarefoundation",
                 "repo": "AWSIM",
-                "stars": 769,
+                "stars": 770,
                 "topics": [
                   "autonomous-driving",
                   "autoware",
@@ -2160,7 +2160,7 @@
             "open_issues": 41,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74930,
+            "stars": 74937,
             "topics": []
           },
           "first_seen": "2026-08-28T17:24:11.926Z"
@@ -2181,7 +2181,7 @@
             "open_issues": 90,
             "owner": "ChristosChristofidis",
             "repo": "awesome-deep-learning",
-            "stars": 29239,
+            "stars": 29244,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2233,7 +2233,7 @@
             "open_issues": 81,
             "owner": "owainlewis",
             "repo": "awesome-artificial-intelligence",
-            "stars": 16900,
+            "stars": 16913,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -2266,7 +2266,7 @@
             "open_issues": 7,
             "owner": "aikorea",
             "repo": "awesome-rl",
-            "stars": 10055,
+            "stars": 10054,
             "topics": []
           },
           "first_seen": "2026-08-28T17:24:11.926Z"
@@ -2287,7 +2287,7 @@
             "open_issues": 40,
             "owner": "kitspace",
             "repo": "awesome-electronics",
-            "stars": 8406,
+            "stars": 8408,
             "topics": [
               "altium",
               "awesome",
@@ -2317,7 +2317,7 @@
             "open_issues": 54,
             "owner": "kiloreux",
             "repo": "awesome-robotics",
-            "stars": 7331,
+            "stars": 7334,
             "topics": [
               "robotics"
             ]
@@ -2409,7 +2409,7 @@
             "open_issues": 10,
             "owner": "jslee02",
             "repo": "awesome-robotics-libraries",
-            "stars": 3124,
+            "stars": 3125,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2693,7 +2693,7 @@
             "open_issues": 0,
             "owner": "uhlik",
             "repo": "bpy",
-            "stars": 1095,
+            "stars": 1094,
             "topics": [
               "addon",
               "blender",
@@ -2924,7 +2924,7 @@
                 "open_issues": 74,
                 "owner": "lichtblick-suite",
                 "repo": "lichtblick",
-                "stars": 1254,
+                "stars": 1255,
                 "topics": [
                   "mcap",
                   "robotics",
@@ -2953,10 +2953,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T08:21:24Z",
-                "open_issues": 1244,
+                "open_issues": 1246,
                 "owner": "rerun-io",
                 "repo": "rerun",
-                "stars": 11877,
+                "stars": 11881,
                 "topics": [
                   "computer-vision",
                   "cpp",
@@ -2992,7 +2992,7 @@
                 "open_issues": 197,
                 "owner": "cnr-isti-vclab",
                 "repo": "meshlab",
-                "stars": 5940,
+                "stars": 5941,
                 "topics": [
                   "3d",
                   "3d-models",
@@ -3017,7 +3017,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:06:51.958Z",
+    "last_updated": "2026-11-29T14:09:18.129Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators.",
@@ -3026,10 +3026,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-06T16:55:35Z",
-      "open_issues": 3,
+      "open_issues": 6,
       "owner": "szenergy",
       "repo": "awesome-lidar",
-      "stars": 1376,
+      "stars": 1377,
       "topics": [
         "3d",
         "3d-lidar",
